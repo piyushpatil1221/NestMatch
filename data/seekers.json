@@ -1,0 +1,266 @@
+[
+  {
+    "id": "SKR001",
+    "name": "Aarav Mehta",
+    "email": "aarav.mehta@email.com",
+    "phone": "+91-9876543210",
+    "budget_min": 12000,
+    "budget_max": 20000,
+    "preferred_localities": [
+      "Andheri West",
+      "Andheri East",
+      "Goregaon East"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-08",
+    "lifestyle_tags": [
+      "early_riser",
+      "non_smoker",
+      "vegetarian",
+      "fitness_enthusiast"
+    ],
+    "roommate_preference": "male",
+    "bio": "Software engineer at a startup. I work out every morning and prefer a clean, quiet environment. Vegetarian cook who loves trying new recipes.",
+    "consent_given_to": [
+      "SKR006"
+    ],
+    "consent_received_from": [],
+    "saved_searches": [
+      "1BHK flat near Bandra East under 25000",
+      "1BHK flat near Bandra East under 25000",
+      "2bhk flats in sanpada navi mumbai",
+      "2bhk flats near sanpada under 50000",
+      "Furnished 2BHK in Powai under 35000 with gym",
+      "3BHK flat in Thane West under 40000 with parking"
+    ]
+  },
+  {
+    "id": "SKR002",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@email.com",
+    "phone": "+91-9876543211",
+    "budget_min": 15000,
+    "budget_max": 25000,
+    "preferred_localities": [
+      "Bandra East",
+      "Andheri West",
+      "Powai"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-08",
+    "lifestyle_tags": [
+      "non_smoker",
+      "pet_lover",
+      "remote_worker",
+      "bookworm"
+    ],
+    "roommate_preference": "female",
+    "bio": "Content writer working remotely. I have a cat named Mochi. Love reading and quiet weekday evenings. Weekend brunch enthusiast.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR003",
+    "name": "Rohan Desai",
+    "email": "rohan.desai@email.com",
+    "phone": "+91-9876543212",
+    "budget_min": 10000,
+    "budget_max": 18000,
+    "preferred_localities": [
+      "Malad West",
+      "Kandivali West",
+      "Borivali East"
+    ],
+    "bhk": 1,
+    "move_in_month": "2026-07",
+    "lifestyle_tags": [
+      "night_owl",
+      "non_smoker",
+      "gamer",
+      "introvert"
+    ],
+    "roommate_preference": "any",
+    "bio": "Data analyst who works odd hours. Quiet and respectful of shared spaces. Enjoy gaming and cooking on weekends.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR004",
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@email.com",
+    "phone": "+91-9876543213",
+    "budget_min": 18000,
+    "budget_max": 30000,
+    "preferred_localities": [
+      "Andheri West",
+      "Bandra East",
+      "Juhu"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-08",
+    "lifestyle_tags": [
+      "early_riser",
+      "non_smoker",
+      "vegetarian",
+      "yoga_practitioner"
+    ],
+    "roommate_preference": "female",
+    "bio": "Marketing manager at a media company. Practice yoga daily. Vegetarian. Looking for a like-minded flatmate who values cleanliness.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR005",
+    "name": "Arjun Nair",
+    "email": "arjun.nair@email.com",
+    "phone": "+91-9876543214",
+    "budget_min": 20000,
+    "budget_max": 35000,
+    "preferred_localities": [
+      "Powai",
+      "Andheri East",
+      "Thane West"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-09",
+    "lifestyle_tags": [
+      "fitness_enthusiast",
+      "non_smoker",
+      "social",
+      "foodie"
+    ],
+    "roommate_preference": "male",
+    "bio": "Product manager at an IT firm. Gym regular and a foodie who loves exploring new restaurants. Social but respectful of personal space.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR006",
+    "name": "Megha Joshi",
+    "email": "megha.joshi@email.com",
+    "phone": "+91-9876543215",
+    "budget_min": 12000,
+    "budget_max": 22000,
+    "preferred_localities": [
+      "Vashi",
+      "Thane West",
+      "Powai"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-08",
+    "lifestyle_tags": [
+      "non_smoker",
+      "vegetarian",
+      "remote_worker",
+      "early_riser"
+    ],
+    "roommate_preference": "female",
+    "bio": "UX designer working from home. Early riser who enjoys morning walks. Vegetarian. Looking for a peaceful living arrangement.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR007",
+    "name": "Karan Singh",
+    "email": "karan.singh@email.com",
+    "phone": "+91-9876543216",
+    "budget_min": 15000,
+    "budget_max": 28000,
+    "preferred_localities": [
+      "Andheri West",
+      "Andheri East",
+      "Goregaon East",
+      "Malad West"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-08",
+    "lifestyle_tags": [
+      "non_smoker",
+      "fitness_enthusiast",
+      "social",
+      "early_riser"
+    ],
+    "roommate_preference": "male",
+    "bio": "Financial analyst. Morning gym person who keeps the apartment tidy. Enjoy weekend meetups with friends but keep weeknights quiet.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR008",
+    "name": "Divya Reddy",
+    "email": "divya.reddy@email.com",
+    "phone": "+91-9876543217",
+    "budget_min": 20000,
+    "budget_max": 32000,
+    "preferred_localities": [
+      "Bandra East",
+      "Dadar West",
+      "Lower Parel",
+      "Worli"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-09",
+    "lifestyle_tags": [
+      "night_owl",
+      "non_smoker",
+      "creative",
+      "foodie",
+      "social"
+    ],
+    "roommate_preference": "any",
+    "bio": "Graphic designer at an ad agency. Work late nights sometimes. Love cooking experimental dishes and hosting small dinner gatherings.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR009",
+    "name": "Vikram Patil",
+    "email": "vikram.patil@email.com",
+    "phone": "+91-9876543218",
+    "budget_min": 10000,
+    "budget_max": 16000,
+    "preferred_localities": [
+      "Borivali East",
+      "Kandivali West",
+      "Malad West"
+    ],
+    "bhk": 1,
+    "move_in_month": "2026-07",
+    "lifestyle_tags": [
+      "early_riser",
+      "non_smoker",
+      "minimalist",
+      "introvert"
+    ],
+    "roommate_preference": "male",
+    "bio": "Junior developer. Minimalist lifestyle, keep things simple and clean. Early to bed, early to rise. Prefer quiet flatmates.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  },
+  {
+    "id": "SKR010",
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@email.com",
+    "phone": "+91-9876543219",
+    "budget_min": 18000,
+    "budget_max": 28000,
+    "preferred_localities": [
+      "Andheri West",
+      "Powai",
+      "Chembur"
+    ],
+    "bhk": 2,
+    "move_in_month": "2026-08",
+    "lifestyle_tags": [
+      "non_smoker",
+      "pet_lover",
+      "yoga_practitioner",
+      "vegetarian",
+      "bookworm"
+    ],
+    "roommate_preference": "female",
+    "bio": "Teacher at an international school. Yoga practitioner and avid reader. Vegetarian who enjoys simple home-cooked meals. Have a small dog.",
+    "consent_given_to": [],
+    "consent_received_from": []
+  }
+]

@@ -1,0 +1,26 @@
+# =============================================================================
+# NestMatch – Dependencies
+# =============================================================================
+
+# Core Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Google Gemini SDK
+google-genai>=1.0.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Request Validation
+pydantic>=2.0.0
+
+# Authentication
+passlib[bcrypt]>=1.7.0
+python-jose[cryptography]>=3.3.0
+
+# Testing
+pytest>=8.0.0
+
+# Type-checking (dev)
+mypy>=1.0.0

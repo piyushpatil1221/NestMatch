@@ -180,8 +180,8 @@ nestmatch/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/Amey-vichave/nestmatch.git
-   cd nestmatch
+   git clone https://github.com/piyushpatil1221/NestMatch.git
+   cd NestMatch
    ```
 
 2. **Setup the Python Backend**:
